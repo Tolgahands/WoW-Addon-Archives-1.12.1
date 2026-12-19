@@ -1,2 +1,2 @@
-# WoW-Addon-Archives
-MY WoW Addon Archives
+# WoW-Addon-Archives-1.12.1
+MY WoW-Addon-Archives-1.12.1
